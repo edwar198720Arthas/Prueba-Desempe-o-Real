@@ -1,0 +1,99 @@
+{
+    "user": [
+        {
+            "id": "",
+            "fullname": "",
+            "email": "",
+            "password": "",
+            "role": "",
+            "Phote": "",
+            "departament": ""
+
+        }
+    ],
+
+    "tasksDashboard": [
+        {
+            "tasksName": "Update Documentation",
+            "assignee": "Sarah Lin",
+            "status": "In Progress",
+            "priority": "Medium",
+            "dueDate": "Oct 24, 2023",
+            "image": ""
+        }, 
+
+        {
+            "tasksName": "Fix Login Authentication",
+            "assignee": "Raj Patel",
+            "status": "Pending",
+            "priority": "High",
+            "dueDate": "Oct 22, 2023",
+            "image": ""
+        }, 
+
+        {
+            "tasksName": "Quarterly Review",
+            "assignee": "Michelle O.",
+            "status": "Completed",
+            "priority": "Low",
+            "dueDate": "Oct 20, 2023",
+            "image": ""
+        },
+
+        {
+            "tasksName": "Database Optimization",
+            "assignee": "Carlos M.",
+            "status": "In Progress",
+            "priority": "High",
+            "dueDate": "Oct 25, 2023",
+            "image": ""
+        }
+    ],
+
+    "myTasks": [
+        {
+            "id": "#MATH-402",
+            "comment": "Due in 2 days",
+            "tasksName": "Advanced Calculus Finals Prep",
+            "category": "Mathematics",
+            "priority": "High",
+            "status": "Pending"
+        },
+
+        {
+            "id": "#PHYS-301",
+            "comment": "Due tomorrow",
+            "tasksName": "Physics Lab Report: Quantum Mechanics",
+            "category": "Physics",
+            "priority": "Medium",
+            "status": "In Progress"
+        },
+
+        {
+            "id": "HIST-101",
+            "comment": "Submitted",
+            "tasksName": "History Essay: Industrial Revolution",
+            "category": "History",
+            "priority": "Low",
+            "status": "Completed"
+        },
+
+        {
+            "id": "CS-204",
+            "comment": "Group Assignmet",
+            "tasksName": "Database Systems Project: Phase 1",
+            "category": "Computer Science",
+            "priority": "High",
+            "status": "In Progress"
+        },
+
+        {
+            "id": "ENG-305",
+            "comment": "Reading",
+            "tasksName": "English Lit: Modernist Poetry",
+            "category": "Literature",
+            "priority": "Medium",
+            "status": "Pending"
+        }
+    ]
+}
